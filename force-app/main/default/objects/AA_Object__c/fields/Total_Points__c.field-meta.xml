@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Points__c</fullName>
+    <label>Total Points</label>
+    <summarizedField>AB_Object__c.Points__c</summarizedField>
+    <summaryFilterItems>
+        <field>AB_Object__c.Is_True__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>AB_Object__c.AA_Object_MDR__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>
